@@ -1,0 +1,48 @@
+local GAMES = {
+	{ name = "Snipe For Animals", places = { 134649509355224 }, universe = 10776692342, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/snipe-for-animals.lua" },
+}
+
+local UNIVERSAL = "https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/universal.lua"
+
+local url = nil
+for _, g in ipairs(GAMES) do
+	if g.universe and g.universe == game.GameId then url = g.url end
+	for _, id in ipairs(g.places or {}) do
+		if id == game.PlaceId then url = g.url end
+	end
+end
+
+if not url then
+	local shown = pcall(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/no-script.lua"))({ Title = "Mochi Hub", Universal = UNIVERSAL })
+	end)
+	if not shown then
+		pcall(function()
+			game:GetService("StarterGui"):SetCore("SendNotification", {
+				Title = "Mochi Hub",
+				Text = "This game isn't supported yet. Request it at mochihub.net/request-script",
+				Duration = 10,
+			})
+		end)
+		if UNIVERSAL then
+			local ok, src = pcall(game.HttpGet, game, UNIVERSAL)
+			local chunk = ok and type(src) == "string" and loadstring(src)
+			if chunk then chunk() end
+		end
+	end
+	return
+end
+
+local ok, src = pcall(game.HttpGet, game, url)
+local chunk = ok and type(src) == "string" and loadstring(src)
+if not chunk then
+	pcall(function()
+		game:GetService("StarterGui"):SetCore("SendNotification", {
+			Title = "Mochi Hub",
+			Text = "Couldn't load the script for this game. Try again in a minute.",
+			Duration = 10,
+		})
+	end)
+	return
+end
+chunk()

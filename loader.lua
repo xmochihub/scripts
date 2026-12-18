@@ -1,5 +1,6 @@
 local GAMES = {
 	{ name = "Snipe For Animals", places = { 134649509355224 }, universe = 10776692342, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/snipe-for-animals.lua" },
+	{ name = "Elemental Dungeons", places = { 10515146389 }, universe = 3825332406, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/elemental-dungeons.lua" },
 	{ name = "Anime Pixel Legends", places = { 127888232241302 }, universe = 10774764208, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/anime-pixel-legends.lua" },
 }
 

@@ -1,6 +1,7 @@
 local GAMES = {
 	{ name = "Snipe For Animals", places = { 134649509355224 }, universe = 10776692342, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/snipe-for-animals.lua" },
 	{ name = "Elemental Dungeons", places = { 10515146389 }, universe = 3825332406, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/elemental-dungeons.lua" },
+	{ name = "Steal An Egg", places = { 107778070777162, 80978566387592 }, universe = 10563114921, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/steal-an-egg.lua" },
 	{ name = "Anime Pixel Legends", places = { 127888232241302 }, universe = 10774764208, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/anime-pixel-legends.lua" },
 	{ name = "Chop a Tree and Grow an Egg", places = { 86473586185495 }, universe = 10774649708, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/chop-a-tree-grow-an-egg.lua" },
 }

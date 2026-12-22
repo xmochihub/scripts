@@ -7,6 +7,7 @@ local GAMES = {
 	{ name = "Chop a Tree and Grow an Egg", places = { 86473586185495 }, universe = 10774649708, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/chop-a-tree-grow-an-egg.lua" },
 	{ name = "Fisch", places = { 131716211654599, 16732694052 }, universe = 5750914919, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/fisch.lua" },
 	{ name = "Operation Z-Day", places = { 137591092988284, 83114359505103 }, universe = 10774046818, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/operation-z-day.lua" },
+	{ name = "Shinobi Origins", places = { 134359460940511, 90835372604018 }, universe = 10773435967, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/shinobi-origins.lua" },
 }
 
 local UNIVERSAL = "https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/universal.lua"

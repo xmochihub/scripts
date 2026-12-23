@@ -9,6 +9,7 @@ local GAMES = {
 	{ name = "Operation Z-Day", places = { 137591092988284, 83114359505103 }, universe = 10774046818, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/operation-z-day.lua" },
 	{ name = "Shinobi Origins", places = { 134359460940511, 90835372604018 }, universe = 10773435967, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/shinobi-origins.lua" },
 	{ name = "Blox Fruits", places = { 2753915549, 85211729168715, 4442272183, 79091703265657, 7449423635, 100117331123089, 73902483975735 }, universe = 994732206, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/blox-fruits.lua" },
+	{ name = "Eleons", places = { 135338626509366, 128481325622882 }, universe = 10066492989, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/eleons.lua" },
 }
 
 local UNIVERSAL = "https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/universal.lua"

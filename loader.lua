@@ -10,6 +10,7 @@ local GAMES = {
 	{ name = "Shinobi Origins", places = { 134359460940511, 90835372604018 }, universe = 10773435967, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/shinobi-origins.lua" },
 	{ name = "Blox Fruits", places = { 2753915549, 85211729168715, 4442272183, 79091703265657, 7449423635, 100117331123089, 73902483975735 }, universe = 994732206, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/blox-fruits.lua" },
 	{ name = "Eleons", places = { 135338626509366, 128481325622882 }, universe = 10066492989, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/eleons.lua" },
+	{ name = "Steal a Brainrot", places = { 109983668079237, 96342491571673, 128762245270197, 99606176102979, 99392882090073, 85621847059032, 78906538690694, 119594317142884, 128855408206367 }, universe = 7709344486, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/steal-a-brainrot.lua" },
 }
 
 local UNIVERSAL = "https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/universal.lua"

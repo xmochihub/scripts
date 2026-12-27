@@ -13,6 +13,7 @@ local GAMES = {
 	{ name = "Steal a Brainrot", places = { 109983668079237, 96342491571673, 128762245270197, 99606176102979, 99392882090073, 85621847059032, 78906538690694, 119594317142884, 128855408206367 }, universe = 7709344486, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/steal-a-brainrot.lua" },
 	{ name = "Native Southerner", places = { 129481103505596 }, universe = 10775400864, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/native-southerner.lua" },
 	{ name = "Murder Mystery 2", places = { 142823291, 335132309, 636649648, 80469437126309, 73210641948512 }, universe = 66654135, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/murder-mystery-2.lua" },
+	{ name = "Evade", places = { 9872472334, 90449594716894, 10324347967, 10662542523, 11353528705, 96537472072550, 10808838353, 10324346056 }, universe = 3647333358, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/evade.lua" },
 }
 
 local UNIVERSAL = "https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/universal.lua"

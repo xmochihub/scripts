@@ -16,6 +16,7 @@ local GAMES = {
 	{ name = "Evade", places = { 9872472334, 90449594716894, 10324347967, 10662542523, 11353528705, 96537472072550, 10808838353, 10324346056 }, universe = 3647333358, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/evade.lua" },
 	{ name = "Half Punch", places = { 73547227876007 }, universe = 10773149360, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/half-punch.lua" },
 	{ name = "Anime Crusaders X", places = { 107573139811370, 72115712027203, 82961470083571 }, universe = 7660436108, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/anime-crusaders-x.lua" },
+	{ name = "Calamity", places = { 113191753203169, 92364864530407, 106602008843053 }, universe = 10771959469, url = "https://raw.githubusercontent.com/xmochihub/scripts/refs/heads/main/calamity.lua" },
 }
 
 local UNIVERSAL = "https://raw.githubusercontent.com/xmochihub/library/refs/heads/main/universal.lua"
